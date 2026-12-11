@@ -1,8 +1,12 @@
 import React from 'react'
 import Section1 from './Components/section1/Section1'
+import Section2 from './Components/section2/Section2'
 const App = () => {
   return (
-    <div><Section1 /></div>
+    <>
+      <div><Section1 /></div>
+      <div><Section2 /></div>
+    </>
   )
 }
 
