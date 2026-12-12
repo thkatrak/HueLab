@@ -1,8 +1,54 @@
 import React from 'react'
+import Card from './Card'
+import av1 from '../../assets/ProjectImgs/av/av1.jpg'
+import av2 from '../../assets/ProjectImgs/av/av2.jpg'
+import av3 from '../../assets/ProjectImgs/av/av3.jpg'
+import av4 from '../../assets/ProjectImgs/av/av4.jpg'
+import av5 from '../../assets/ProjectImgs/av/av5.jpg'
+import av6 from '../../assets/ProjectImgs/av/av6.jpg'
+import { ArrowRight } from 'lucide-react'
 
 const Section2 = () => {
+  const cards = [
+    { image: av1, name: 'Aris Nova', items: '3k items' },
+    { image: av2, name: 'Mira Stone', items: '5k items' },
+    { image: av3, name: 'Liam Cole', items: '2k items' },
+    { image: av4, name: 'Nora Vale', items: '4k items' },
+    { image: av5, name: 'Theo Lane', items: '6k items' },
+    { image: av6, name: 'Ella Rose', items: '7k items' },
+  ]
+
   return (
-    <div>Section 2</div>
+    <section className="flex min-h-[360px] w-full items-center bg-[#f4f4f3] px-7 py-5">
+      <div className="flex w-full items-center gap-7">
+        <div className="w-[230px] shrink-0">
+          <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.32em] text-[#77777e]">
+            Featured artists
+          </p>
+          <h2 className="text-[36px] leading-[0.95] font-medium tracking-[-0.045em] text-[#202127]">
+            Creators
+            <br />
+            shaping the
+            <br />
+            future of art
+          </h2>
+          <button
+            type="button"
+            className="mt-8 flex items-center gap-2 text-[12px] font-medium text-[#202127]"
+          >
+            See all artists
+            <ArrowRight size={14} strokeWidth={1.8} aria-hidden="true" />
+          </button>
+        </div>
+        <div className="min-w-0 flex-1 overflow-hidden">
+          <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {cards.map((card) => (
+              <Card key={card.name} image={card.image} name={card.name} items={card.items} />
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
   )
 }
 

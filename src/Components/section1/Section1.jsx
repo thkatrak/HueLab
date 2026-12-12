@@ -1,8 +1,8 @@
 import { ArrowRight, Flower2, Search } from 'lucide-react';
-import section1Background from '../../assets/ProjectReference/bg.jpg';
-import avatar1 from '../../assets/ProjectReference/av1.jpg';
-import avatar2 from '../../assets/ProjectReference/av2.jpg';
-import avatar3 from '../../assets/ProjectReference/av3.jpg';
+import section1Background from '../../assets/ProjectImgs/av/bg.jpg';
+import avatar1 from '../../assets/ProjectImgs/av/av1.jpg';
+import avatar2 from '../../assets/ProjectImgs/av/av2.jpg';
+import avatar3 from '../../assets/ProjectImgs/av/av3.jpg';
 
 const Section1 = () => {
   return (
