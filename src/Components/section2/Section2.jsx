@@ -17,15 +17,16 @@ const Section2 = () => {
     { image: av5, name: 'Theo Lane', items: '6k items' },
     { image: av6, name: 'Ella Rose', items: '7k items' },
   ]
+  const loopCards = [...cards, ...cards]
 
   return (
-    <section className="flex min-h-[360px] w-full items-center bg-[#f4f4f3] px-7 py-5">
-      <div className="flex w-full items-center gap-7">
-        <div className="w-[230px] shrink-0">
+    <section id="artists" className="flex min-h-[560px] w-full items-center overflow-hidden bg-white px-4 py-8 scroll-mt-20 sm:min-h-[360px] sm:px-7 sm:py-5">
+      <div className="flex w-full flex-col items-start gap-6 sm:flex-row sm:items-center sm:gap-7">
+        <div className="w-full shrink-0 sm:w-[230px]">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.32em] text-[#77777e]">
             Featured artists
           </p>
-          <h2 className="text-[36px] leading-[0.95] font-medium tracking-[-0.045em] text-[#202127]">
+          <h2 className="text-[34px] leading-[0.95] font-medium tracking-[-0.045em] text-[#202127] sm:text-[36px]">
             Creators
             <br />
             shaping the
@@ -41,9 +42,9 @@ const Section2 = () => {
           </button>
         </div>
         <div className="min-w-0 flex-1 overflow-hidden">
-          <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {cards.map((card) => (
-              <Card key={card.name} image={card.image} name={card.name} items={card.items} />
+          <div className="section2-marquee flex w-max gap-4">
+            {loopCards.map((card, index) => (
+              <Card key={`${card.name}-${index}`} image={card.image} name={card.name} items={card.items} />
             ))}
           </div>
         </div>

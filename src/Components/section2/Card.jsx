@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react'
 
 const Card = ({ image, name, items }) => {
   return (
-    <article className="relative h-[400px] w-[300px] shrink-0 snap-start overflow-hidden rounded-[22px] bg-[#e8e8e8]">
+    <article className="relative h-[330px] w-[250px] shrink-0 snap-start overflow-hidden rounded-[22px] bg-[#e8e8e8] sm:h-[400px] sm:w-[300px]">
       <img src={image} alt={name} className="h-full w-full object-cover" />
       <div className="absolute right-3 bottom-3 left-3 flex h-[58px] items-center gap-3 rounded-[16px] border border-white/40 bg-white/45 px-3 backdrop-blur-md">
         <img
