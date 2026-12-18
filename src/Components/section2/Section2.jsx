@@ -1,11 +1,11 @@
 import React from 'react'
 import Card from './Card'
-import av1 from '../../assets/ProjectImgs/av/av1.jpg'
-import av2 from '../../assets/ProjectImgs/av/av2.jpg'
-import av3 from '../../assets/ProjectImgs/av/av3.jpg'
-import av4 from '../../assets/ProjectImgs/av/av4.jpg'
-import av5 from '../../assets/ProjectImgs/av/av5.jpg'
-import av6 from '../../assets/ProjectImgs/av/av6.jpg'
+import av1 from '../../assets/ProjectImgs/avatars/avatar1.jpg'
+import av2 from '../../assets/ProjectImgs/avatars/avatar2.jpg'
+import av3 from '../../assets/ProjectImgs/avatars/avatar3.jpg'
+import av4 from '../../assets/ProjectImgs/avatars/avatar4.jpg'
+import av5 from '../../assets/ProjectImgs/avatars/avatar5.jpg'
+import av6 from '../../assets/ProjectImgs/avatars/avatar6.jpg'
 import { ArrowRight } from 'lucide-react'
 
 const Section2 = () => {

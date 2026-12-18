@@ -1,9 +1,9 @@
 import { ArrowRight, Flower2, Search } from 'lucide-react';
 import { useState } from 'react';
-import section1Background from '../../assets/ProjectImgs/av/bg.jpg';
-import avatar1 from '../../assets/ProjectImgs/av/av1.jpg';
-import avatar2 from '../../assets/ProjectImgs/av/av2.jpg';
-import avatar3 from '../../assets/ProjectImgs/av/av3.jpg';
+import section1Background from '../../assets/ProjectImgs/avatars/hero-bg.jpg';
+import avatar1 from '../../assets/ProjectImgs/avatars/avatar1.jpg';
+import avatar2 from '../../assets/ProjectImgs/avatars/avatar2.jpg';
+import avatar3 from '../../assets/ProjectImgs/avatars/avatar3.jpg';
 
 const Section1 = () => {
   const [activeNav, setActiveNav] = useState('Explore')

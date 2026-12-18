@@ -1,10 +1,10 @@
 import React from 'react'
 import { ArrowRight } from 'lucide-react'
-import heroArt from '../../assets/ProjectImgs/av/Aristotle.jpg'
-import abstractArt from '../../assets/ProjectImgs/av/av1.jpg'
-import sculptureArt from '../../assets/ProjectImgs/av/av7.jpg'
-import minimalArt from '../../assets/ProjectImgs/av/av2.jpg'
-import fantasyArt from '../../assets/ProjectImgs/av/av8.jpg'
+import heroArt from '../../assets/ProjectImgs/avatars/aristotle.jpg'
+import abstractArt from '../../assets/ProjectImgs/avatars/avatar1.jpg'
+import sculptureArt from '../../assets/ProjectImgs/avatars/avatar7.jpg'
+import minimalArt from '../../assets/ProjectImgs/avatars/avatar2.jpg'
+import fantasyArt from '../../assets/ProjectImgs/avatars/avatar8.jpg'
 
 const Section3 = () => {
   const collections = [

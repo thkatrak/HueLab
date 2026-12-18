@@ -1,6 +1,6 @@
 import React from 'react'
 import { ArrowRight } from 'lucide-react'
-import communityBackground from '../../assets/ProjectImgs/av/section 4 bg.jpg'
+import communityBackground from '../../assets/ProjectImgs/avatars/community-bg.jpg'
 
 const Section4 = () => {
   return (
